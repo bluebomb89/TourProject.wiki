@@ -1,0 +1,1 @@
+System.out.println(StringEscapeUtils.unescapeJava(data)); // 유니코드를 UTF-8한글로 변경하는 소스
